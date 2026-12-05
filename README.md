@@ -1,10 +1,5 @@
-# Aegean Reforge (archived)
+# Aegean Reforge
 
-> **This repository is archived.** Aegean Reforge is now integrated into
-> **[AegeanWorks/AIKit](https://github.com/AegeanWorks/AIKit)**, where `reforge/` and `reforge.py`
-> are the only source of truth. Install or clone AIKit to use it:
-> `python aikit.py reforge --help` (AIKit project registry) or `python reforge.py --help`.
-> This archive keeps the history, tags and issues readable; do not open new pull requests here.
 
 <!-- aegean:media:start -->
 <p align="center"><img src="assets/social-preview.png" alt="Aegean-Reforge social preview" width="100%"></p>
@@ -12,6 +7,8 @@
 <!-- aegean:media:end -->
 
 > Progressive, evidence-backed Git history auditing and autonomous safe repair.
+
+> **Archived**: Integrated into AegeanWorks/AIKit as reforge/ plus reforge.py; this archive keeps the history only (archived 2026-12-05). This project is read-only; its GitHub repository is archived.
 
 Aegean Reforge walks a repository's history in independent runs. A run starts at `--start`, grows
 by `--step` per stage and stops at `--stop` (defaults 3/3, unlimited): 3, 6, 9, ... or 4, 6, 8, 10.

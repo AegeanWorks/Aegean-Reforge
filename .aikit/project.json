@@ -1,0 +1,32 @@
+{
+  "schema": 1,
+  "name": "aegean-reforge",
+  "topics": [
+    "aegeanworks",
+    "ai-agents",
+    "aikit",
+    "aikit-integrated",
+    "audit",
+    "autonomous-agents",
+    "cli",
+    "code-repair",
+    "developer-tools",
+    "git",
+    "git-history",
+    "history",
+    "python",
+    "regression-testing",
+    "reliability",
+    "security",
+    "software",
+    "source-available",
+    "static-analysis",
+    "testing"
+  ],
+  "archived": true,
+  "archived_at": "2026-12-05",
+  "archive_reason": "Integrated into AegeanWorks/AIKit as reforge/ plus reforge.py; this archive keeps the history only",
+  "archive_repo": "AegeanWorks/Aegean-Reforge",
+  "archive_description": "[ARCHIVED] Aegean Reforge is integrated into AegeanWorks/AIKit. Progressive, evidence-backed Git history auditing and safe repair now ships as reforge/ plus reforge.py.",
+  "archive_origin": "projects/Aegean-Reforge"
+}
